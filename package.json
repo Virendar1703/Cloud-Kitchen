@@ -1,0 +1,22 @@
+{
+  "name": "cloud-kitchen",
+  "version": "1.0.0",
+  "description": "Cloud Kitchen Web and Mobile Application",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "web",
+    "mobile"
+  ],
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../web && npm install",
+    "dev:backend": "cd backend && npm run start:dev",
+    "dev:web": "cd web && npm start",
+    "dev:mobile": "cd mobile && npm start",
+    "build:backend": "cd backend && npm run build",
+    "build:web": "cd web && npm run build"
+  },
+  "keywords": ["cloud-kitchen", "food-delivery", "restaurant"],
+  "author": "",
+  "license": "MIT"
+}
